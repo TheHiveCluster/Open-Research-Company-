@@ -44,6 +44,12 @@ You can help by:
 - Joining discussions on X (@BlackRoseOfTHC) or Base App
 
 **ORC: Research for All. Built collectively around real lives.**
+## Legal & Contributing
+
+This project is licensed under the [MIT License](LICENSE).  
+See [CONTRIBUTING.md](CONTRIBUTING.md) for how to contribute.
+
+We welcome all contributions around real lives — no pressure, just progress.
 
 — BlackRose420 (@BlackRoseOfTHC)  
 Pomona, CA
