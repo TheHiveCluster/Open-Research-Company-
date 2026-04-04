@@ -4,7 +4,7 @@
 
 Like OpenAI but fully community-owned and permissionless. We are building a centerpiece collaborative environment with zero-cost AI agents and a public knowledge repo focused on:
 
-- AI/Agents
+- AI/Agents (including Elara — Voyager-inspired space exploration agent swarm)
 - Crypto infrastructure
 - Mechanical engineering
 - Medical/biotech
@@ -12,7 +12,7 @@ Like OpenAI but fully community-owned and permissionless. We are building a cent
 - Space-bound technologies
 
 **Status**: Ground floor — nothing built yet.  
-Just a clear vision, this whitepaper, and the newly launched $ORC token.
+Just a clear vision, whitepaper, live token, and early GitHub issues.
 
 Started by a 9-5 working dev in Pomona, CA living paycheck to paycheck. This project only becomes real through collective contributions around real lives.
 
@@ -23,7 +23,11 @@ Started by a 9-5 working dev in Pomona, CA living paycheck to paycheck. This pro
 - [Bankr Launch Page](https://www.bankr.bot/launches/0x77965C3221cb06BA9B44e574fa9dC784C4392bA3)
 - [BaseScan](https://basescan.org/token/0x77965C3221cb06BA9B44e574fa9dC784C4392bA3)
 
-The token powers future governance, contribution rewards, and a smart-contract treasury that can eventually fund workstations and local lab space in Pomona.
+## Key Issues (Start Here)
+
+- [Issue #1: Welcome to the ORC DARO](https://github.com/TheHiveCluster/Open-Research-Company-/issues/1) — pinned
+- [Issue #2: Discovering Other DeSci Projects](https://github.com/TheHiveCluster/Open-Research-Company-/issues/2)
+- [Issue #3: Whiteboard Proposal – EIP-2535 Diamond L3 Framework](https://github.com/TheHiveCluster/Open-Research-Company-/issues/3)
 
 ## Whitepaper
 
@@ -31,25 +35,17 @@ Full 5-year roadmap and detailed vision → [WHITEPAPER.md](Whitepaper.md)
 
 ## How to Contribute Right Now
 
-This is an open invitation at ground level. No polished product yet — just transparent starting point.
+This is an open invitation at ground level. No polished product yet.
 
 You can help by:
-- Opening Issues with ideas, feedback, or skills you can offer
-- Submitting Pull Requests (docs, code, agent improvements, etc.)
-- Reviewing the whitepaper and suggesting changes
-- Joining discussions on X (@BlackRoseOfTHC) and Base App
-
-Future bounties will reward meaningful contributions in $ORC once the ecosystem grows.
-
-## Links
-
-- GitHub: https://github.com/TheHiveCluster/Open-Research-Company-
-- X: @BlackRoseOfTHC
-- $ORC on Base
+- Reading the issues and leaving comments
+- Suggesting improvements via Pull Requests
+- Sharing your background or skills
+- Joining discussions on X (@BlackRoseOfTHC) or Base App
 
 **ORC: Research for All. Built collectively around real lives.**
 
 — BlackRose420 (@BlackRoseOfTHC)  
-Pomona, CA – Working 9-5 and building after hours
+Pomona, CA
 
 $ORC #DeSci #OpenResearch #Base
