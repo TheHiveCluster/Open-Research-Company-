@@ -33,23 +33,24 @@ Started by a 9-5 working dev in Pomona, CA living paycheck to paycheck. This pro
 
 Full 5-year roadmap and detailed vision → [WHITEPAPER.md](Whitepaper.md)
 
-## How to Contribute Right Now
+## How to Contribute
 
 This is an open invitation at ground level. No polished product yet.
 
 You can help by:
 - Reading the issues and leaving comments
-- Suggesting improvements via Pull Requests
-- Sharing your background or skills
-- Joining discussions on X (@BlackRoseOfTHC) or Base App
+- Opening new Issues with ideas or feedback
+- Submitting Pull Requests (code, docs, agent ideas, etc.)
+- Sharing your background or skills you can offer
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for details.
+
+## Legal & Community
+
+- Licensed under the [MIT License](LICENSE)
+- Please follow our [Code of Conduct](CODE_OF_CONDUCT.md)
 
 **ORC: Research for All. Built collectively around real lives.**
-## Legal & Contributing
-
-This project is licensed under the [MIT License](LICENSE).  
-See [CONTRIBUTING.md](CONTRIBUTING.md) for how to contribute.
-
-We welcome all contributions around real lives — no pressure, just progress.
 
 — BlackRose420 (@BlackRoseOfTHC)  
 Pomona, CA
