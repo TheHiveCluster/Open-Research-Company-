@@ -49,6 +49,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for details.
 
 - Licensed under the [MIT License](LICENSE)
 - Please follow our [Code of Conduct](CODE_OF_CONDUCT.md)
+- See [.gitignore](.gitignore) for ignored files
 
 **ORC: Research for All. Built collectively around real lives.**
 
